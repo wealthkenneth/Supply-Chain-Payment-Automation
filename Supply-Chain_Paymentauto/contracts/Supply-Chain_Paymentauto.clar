@@ -132,7 +132,6 @@
     (ok true)
   )
 )
-
 ;; Update order status (can trigger automatic payments)
 (define-public (update-order-status (order-id uint) (new-status uint))
   (let ((order (unwrap! (map-get? orders { order-id: order-id }) ERR-ORDER-NOT-FOUND)))
