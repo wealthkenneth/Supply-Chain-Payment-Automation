@@ -270,7 +270,6 @@
 (define-read-only (get-escrow-balance (order-id uint))
   (default-to u0 (get balance (map-get? order-escrow { order-id: order-id })))
 )
-
 ;; Get current order counter
 (define-read-only (get-order-counter)
   (var-get order-counter)
