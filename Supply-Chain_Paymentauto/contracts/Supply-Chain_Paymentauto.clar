@@ -202,7 +202,6 @@
                 (ok true))))
   )
 )
-
 ;; Make payment from escrow
 (define-private (make-payment (order-id uint) (recipient principal) (amount uint) (payment-type (string-ascii 20)))
   (let ((order (unwrap! (map-get? orders { order-id: order-id }) ERR-ORDER-NOT-FOUND))
