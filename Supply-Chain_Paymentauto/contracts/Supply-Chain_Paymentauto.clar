@@ -112,7 +112,6 @@
     (ok order-id)
   )
 )
-
 ;; Fund escrow for an order
 (define-public (fund-escrow (order-id uint) (amount uint))
   (let ((order (unwrap! (map-get? orders { order-id: order-id }) ERR-ORDER-NOT-FOUND))
