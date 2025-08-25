@@ -274,7 +274,6 @@
 (define-read-only (get-order-counter)
   (var-get order-counter)
 )
-
 ;; Check if all payments are made
 (define-read-only (are-all-payments-made (order-id uint))
   (match (map-get? orders { order-id: order-id })
