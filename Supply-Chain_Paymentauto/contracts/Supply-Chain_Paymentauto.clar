@@ -155,7 +155,6 @@
     (ok true)
   )
 )
-
 ;; Check if sender is authorized to update to specific status
 (define-private (is-authorized-for-status (sender principal) (order-id uint) (status uint))
   (let ((order (unwrap! (map-get? orders { order-id: order-id }) false)))
