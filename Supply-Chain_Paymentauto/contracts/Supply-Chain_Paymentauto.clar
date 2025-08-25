@@ -174,7 +174,6 @@
                     false))))
   )
 )
-
 ;; Process milestone payments automatically
 (define-private (process-milestone-payment (order-id uint) (status uint))
   (let ((order (unwrap! (map-get? orders { order-id: order-id }) ERR-ORDER-NOT-FOUND)))
