@@ -234,7 +234,6 @@
     (ok true)
   )
 )
-
 ;; Emergency withdrawal by buyer (if supplier fails to deliver)
 ;; Modified to use order counter difference instead of block-height
 (define-public (emergency-withdraw (order-id uint))
