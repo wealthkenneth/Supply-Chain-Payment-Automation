@@ -266,7 +266,6 @@
 (define-read-only (get-order (order-id uint))
   (map-get? orders { order-id: order-id })
 )
-
 ;; Get escrow balance
 (define-read-only (get-escrow-balance (order-id uint))
   (default-to u0 (get balance (map-get? order-escrow { order-id: order-id })))
